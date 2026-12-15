@@ -12,7 +12,7 @@ You have to set the DNS servers to use Google DNS service (default DNS server se
 
 # How to build
 This service is a Go pure code, so you just need to go to compile it. 
-1. Install [Go 1.21.1+](https://go.dev/dl)
+1. Install [Go 1.27.5+](https://go.dev/dl)
 2. run `go get -v -u` to install and update dependencies
 3. run `GOOS=linux GOARCH=amd64 go build -v -ldflags "-w -s" -o MY-SERVICE-NAME.app` to compile it for Linux on amd64 platforms, 
 check [Go Documentation](https://go.dev/doc/install/source#environment) for more information to build for other platforms. 
