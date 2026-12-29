@@ -37,7 +37,7 @@ func TestStringUtils(t *testing.T) {
 		if actual != testCase["expected"].(string) {
 			t.Errorf("Interpolation failed expected: '%s' but actual: '%s'", testCase["expected"].(string), actual)
 		} else {
-			t.Logf(testCase["pattern"].(string) + " test passed.")
+			t.Logf("%s test passed.", testCase["pattern"].(string))
 		}
 	}
 
